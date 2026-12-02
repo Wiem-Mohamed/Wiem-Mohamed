@@ -68,7 +68,12 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo" />
 </div>
-###
+
+## 📫 Get in Touch
  
-<p align="left">Open to connecting with fellow engineers and recruiters. Feel free to reach out on LinkedIn.</p>
+Open to professional conversations and opportunities around full-stack development and distributed architectures.
+ 
+<p>
+  <a href="https://www.linkedin.com/in/wiem-mohamed-165040242/">🔗 Connect with me on LinkedIn</a>
+</p>
  
