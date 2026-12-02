@@ -52,7 +52,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keycloak/keycloak-original.svg" height="40" alt="keycloak logo" />
+  <img src="https://cdn.simpleicons.org/keycloak/4D4D4D" height="40" alt="keycloak logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo" />
   <img width="12" />
@@ -72,10 +72,8 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo" />
   <img width="12" />
-  <img src="https://img.shields.io/badge/UML-FABD14?style=for-the-badge&logoColor=black" height="28" alt="UML" />
+  <img src="https://img.shields.io/badge/StarUML-E8590C?style=for-the-badge&logoColor=white" height="28" alt="StarUML" />
 </div>
-###
- 
 <h3 align="center">📫 Let's Connect</h3>
  
 <p align="center">Open to professional conversations and opportunities around<br>full-stack development and distributed architectures.</p>
