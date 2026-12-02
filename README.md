@@ -14,7 +14,6 @@
  🗄️ I'm comfortable with both relational and NoSQL databases.<br>
  🤝 I've worked on several projects in team environments, using Git and GitHub for collaboration.<br>
  🚀 I keep learning new tools and technologies, and I stay up to date with AI tools and assistants.</p>
-
 <h3 align="left">Languages and Tools</h3>
  
 ###
@@ -23,6 +22,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/apachemaven/C71A36" height="40" alt="maven logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="40" alt="kafka logo" />
   <img width="12" />
@@ -48,6 +49,8 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" />
   <img width="12" />
+  <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="40" alt="kubernetes logo" />
+  <img width="12" />
   <img src="https://cdn.simpleicons.org/keycloak/4D4D4D" height="40" alt="keycloak logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo" />
@@ -68,7 +71,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo" />
   <img width="12" />
-
 </div>
 <h3 align="left">📫 Let's Connect</h3>
  
@@ -78,4 +80,5 @@
     <img src="https://img.shields.io/badge/Connect_with_me_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="42" alt="Connect with Wiem Mohamed on LinkedIn" />
   </a>
 </p>
+ 
  
