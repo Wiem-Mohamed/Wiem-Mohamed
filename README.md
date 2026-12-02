@@ -72,7 +72,7 @@
 </div>
 <h3 align="left">📫 Let's Connect</h3>
  
-<p align="left">Open to professional conversations and opportunities around<br>full-stack development and distributed architectures.</p>
+<p align="left">Open to professional conversations and opportunities around full-stack development and distributed architectures.</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/wiem-mohamed-165040242/" target="_blank">
     <img src="https://img.shields.io/badge/Connect_with_me_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="42" alt="Connect with Wiem Mohamed on LinkedIn" />
