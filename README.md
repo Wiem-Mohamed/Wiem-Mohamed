@@ -61,10 +61,6 @@ I'm Wiem, a software engineer from Tunisia with hands-on professional experience
   <img width="12" />
   <img src="https://cdn.simpleicons.org/keycloak/4D4D4D" height="40" alt="keycloak logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" height="40" alt="junit logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/sonarqube/4E9BCD" height="40" alt="sonarqube logo" />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="android studio logo" />
