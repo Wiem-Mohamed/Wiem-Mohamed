@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋 I'm Wiem Mohamed</h1>
  
-<h3 align="center">Software Engineer · Java / Spring Boot · Angular </h3>
+<h3 align="center">Software Engineer · Java / Spring Boot · Angular</h3>
  
 ###
  
@@ -14,15 +14,11 @@
 - 🗄️ I'm comfortable with both relational and NoSQL databases<br>
 - 🤝 I've worked on several projects in team environments, using Git and GitHub for collaboration<br>
 - 🚀 I keep learning new tools and use AI assistants such as Claude Code and ChatGPT to work faster and write better code</p>
-
- 
 <div align="center">
   <a href="https://www.linkedin.com/in/wiem-mohamed-165040242/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
 </div>
-
- 
 <h3 align="left">Languages and Tools</h3>
  
 ###
@@ -68,12 +64,14 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo" />
 </div>
-
-## 📫 Get in Touch
+###
  
-Open to professional conversations and opportunities around full-stack development and distributed architectures.
+<h3 align="center">📫 Let's Connect</h3>
  
-<p>
-  <a href="https://www.linkedin.com/in/wiem-mohamed-165040242/">🔗 Connect with me on LinkedIn</a>
+<p align="center">Open to professional conversations and opportunities around<br>full-stack development and distributed architectures.</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/wiem-mohamed-165040242/" target="_blank">
+    <img src="https://img.shields.io/badge/Connect_with_me_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="42" alt="Connect with Wiem Mohamed on LinkedIn" />
+  </a>
 </p>
  
