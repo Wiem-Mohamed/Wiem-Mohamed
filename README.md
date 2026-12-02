@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋 I'm Wiem Mohamed</h1>
  
-<h3 align="center">Software Engineer · Java / Spring Boot · Angular · Microservices</h3>
+<h3 align="center">Software Engineer · Java / Spring Boot · Angular </h3>
  
 ###
  
