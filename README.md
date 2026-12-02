@@ -14,14 +14,14 @@
 - 🗄️ I'm comfortable with both relational and NoSQL databases<br>
 - 🤝 I've worked on several projects in team environments, using Git and GitHub for collaboration<br>
 - 🚀 I keep learning new tools and use AI assistants such as Claude Code and ChatGPT to work faster and write better code</p>
-###
+
  
 <div align="center">
   <a href="https://www.linkedin.com/in/wiem-mohamed-165040242/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
 </div>
-###
+
  
 <h3 align="left">Languages and Tools</h3>
  
